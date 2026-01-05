@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pan-Zoom Map View (WebGPU + Rust + WASM)</title>
+    <style>
+      html, body { height: 100%; margin: 0; background: #1b1f26; color: #dfe7ef; }
+      #container { height: 100%; display: flex; align-items: center; justify-content: center; }
+      #map-canvas { width: 960px; height: 600px; border: 1px solid #2d3340; background: #12161c; }
+      #hud { position: fixed; top: 8px; left: 8px; font: 12px/1.4 system-ui, sans-serif; }
+    </style>
+  </head>
+  <body>
+    <div id="hud">Drag to pan, wheel to zoom · <a href="/ARCHITECTURE.md" target="_blank" rel="noopener" style="color:#8fb3ff; text-decoration:none;">Architecture</a></div>
+    <div id="container">
+      <canvas id="map-canvas"></canvas>
+    </div>
+    <script type="module" src="./main.js"></script>
+  </body>
+  </html>
